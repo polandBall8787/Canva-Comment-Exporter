@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Canva Comment Exporter",
+  "version": "1.0",
+  "description": "自動抓取 Canva 物件評論並匯出文本",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
